@@ -65,6 +65,18 @@ class Loop{
 			  */
 			  
 			  
+			    /* another method
+			   int x=1;
+			   while(x<=10){
+				   if(x%2==1){
+			   
+			      System.out.println("Odd Numbers :"+x);
+				   }
+			       x=x++;
+			 
+			   */
+			  
+			  
 			   int x=1;
 			   while(x<=5){
 			   
